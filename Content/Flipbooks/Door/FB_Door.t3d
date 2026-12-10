@@ -1,0 +1,7 @@
+Begin Object Class=/Script/Paper2D.PaperFlipbook Name="FB_Door" ExportPath="/Script/Paper2D.PaperFlipbook'/Game/Sprites/KeyItems/Door/FB_Door.FB_Door'"
+   FramesPerSecond=4.000000
+   KeyFrames(0)=(Sprite="/Script/Paper2D.PaperSprite'/Game/Sprites/KeyItems/Door/door_idle_frame_01_Sprite.door_idle_frame_01_Sprite'")
+   KeyFrames(1)=(Sprite="/Script/Paper2D.PaperSprite'/Game/Sprites/KeyItems/Door/door_idle_frame_02_Sprite.door_idle_frame_02_Sprite'")
+   KeyFrames(2)=(Sprite="/Script/Paper2D.PaperSprite'/Game/Sprites/KeyItems/Door/door_idle_frame_03_Sprite.door_idle_frame_03_Sprite'")
+   KeyFrames(3)=(Sprite="/Script/Paper2D.PaperSprite'/Game/Sprites/KeyItems/Door/door_idle_frame_04_Sprite.door_idle_frame_04_Sprite'")
+End Object
